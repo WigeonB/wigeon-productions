@@ -3,25 +3,30 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>WIGEON PRODUCTIONS — Producción Musical Pop, R&amp;B, Funk &amp; Jazz</title>
-  <meta name="description" content="WIGEON PRODUCTIONS — Producción musical, mezcla, mastering y bajo en vivo para Pop, R&B, Funk y Jazz. Ingeniero de sonido y músico. Remoto mundial (ES/EN) y Zipaquirá / Bogotá." />
+  <title>WIGEON PRODUCTIONS — Producción Musical Pop, R&amp;B, Funk, Jazz &amp; House</title>
+  <meta name="description" content="WIGEON PRODUCTIONS — Producción musical, arreglos, mezcla, mastering y bajo/teclados en vivo para Pop, R&B, Funk, Jazz y Disco House. Ingeniero de sonido y músico. Remoto mundial (ES/EN) y Zipaquirá / Bogotá." />
 
-  <!-- Open Graph para compartir por WhatsApp / Instagram -->
-  <meta property="og:title" content="WIGEON PRODUCTIONS — Pop, R&B, Funk & Jazz Music Production" />
-  <meta property="og:description" content="Transformo tus ideas y notas de voz en canciones listas para Spotify con groove real, armonía sólida e ingeniería limpia." />
+  <!-- Open Graph -->
+  <meta property="og:title" content="WIGEON PRODUCTIONS — Music Production & Sound Engineering" />
+  <meta property="og:description" content="Producción musical con groove real, armonía sólida e ingeniería limpia. Escucha el portafolio." />
   <meta property="og:type" content="website" />
-  <meta name="theme-color" content="#101010" />
+  <meta name="theme-color" content="#0A0908" />
   <link rel="icon" type="image/png" href="assets/wigeon-logo.png" />
 
-  <!-- Google Fonts: Tipografía editorial fiel al ADN de WIGEON -->
+  <!-- Tipografía editorial boutique de estudio musical (cero estética de programación) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Antonio:wght@500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Navegación fija -->
+  <!-- Barra sutil de progreso de lectura -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <!-- Grano analógico sutil -->
+  <div class="analog-grain" aria-hidden="true"></div>
+
+  <!-- Navegación flotante estilo estudio boutique -->
   <header class="site-header" id="top">
     <div class="container nav-inner">
       <a href="#top" class="brand" aria-label="WIGEON PRODUCTIONS Home">
@@ -29,8 +34,8 @@
           <img src="assets/wigeon-logo.png" alt="Logo oficial WIGEON PRODUCTIONS" width="40" height="40" />
         </span>
         <span class="brand-text">
-          <span class="brand-title">WIGEON PRODUCTIONS</span>
-          <span class="brand-sub">MUSIC &amp; AUDIO</span>
+          <span class="brand-title">WIGEON</span>
+          <span class="brand-sub">PRODUCTIONS</span>
         </span>
       </a>
 
@@ -67,30 +72,32 @@
   </header>
 
   <main>
-    <!-- HERO: Posicionamiento + Audio reproducible inmediato -->
+    <!-- HERO EDITORIAL CON ILUMINACIÓN AMBIENTAL Y VINILO INTERACTIVO -->
     <section class="hero">
       <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
       <div class="hero-scrim" aria-hidden="true"></div>
 
       <div class="container hero-grid">
-        <div class="hero-copy">
+        <div class="hero-copy reveal">
           <div class="eyebrow">
-            <span class="status-dot"></span>
-            <span data-i18n="hero.eyebrow">POP · R&amp;B · FUNK · JAZZ · PRODUCCIÓN MUSICAL</span>
+            <span class="eyebrow-line" aria-hidden="true"></span>
+            <span data-i18n="hero.eyebrow">Pop · R&amp;B · Funk · Jazz · Disco House</span>
           </div>
 
           <h1 class="hero-title" data-i18n="hero.title">
-            DE NOTA DE VOZ A CANCIÓN LISTA PARA SPOTIFY
+            De nota de voz a canción <em>lista para sonar</em> en grande.
           </h1>
 
           <p class="hero-lead" data-i18n="hero.lead">
-            Producción musical, arreglos, bajo en vivo y mezcla para artistas de <strong>Pop, R&amp;B, Funk y Jazz</strong>. Combino formación en ingeniería de sonido y musicalidad real para que tu proyecto tenga groove, carácter y claridad comercial.
+            Producción musical, arreglos, bajo y teclados en vivo, y mezcla para artistas de <strong>Pop, R&amp;B, Funk, Jazz y House</strong>. Uno formación en ingeniería de sonido con musicalidad real para que tu música tenga groove, carácter y claridad comercial.
           </p>
 
           <div class="hero-ctas">
             <a href="#portafolio" class="btn btn-primary btn-lg">
               <span data-i18n="hero.ctaListen">Escuchar Portafolio</span>
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
             </a>
             <a href="#cotizar" class="btn btn-ghost btn-lg" data-i18n="hero.ctaQuote">
               Cotizar mi proyecto
@@ -102,75 +109,96 @@
               <span class="meta-label" data-i18n="hero.metaLocLabel">Modalidad</span>
               <span class="meta-value" data-i18n="hero.metaLocValue">Remoto Mundial (ES/EN) · Zipaquirá / Bogotá</span>
             </div>
+            <div class="meta-divider" aria-hidden="true"></div>
             <div class="meta-item">
               <span class="meta-label" data-i18n="hero.metaCredLabel">Trayectoria</span>
-              <span class="meta-value" data-i18n="hero.metaCredValue">Spotify · YouTube · 2.º Lugar GENFEST 2023</span>
+              <span class="meta-value" data-i18n="hero.metaCredValue">YouTube · Spotify · 2.º Lugar GENFEST 2023</span>
             </div>
           </div>
         </div>
 
-        <!-- Reproductor destacado inmediato (sin salir de la web) -->
-        <aside class="hero-player-card" aria-label="Reproductor destacado">
-          <div class="player-card-top">
-            <div>
-              <span class="mono-tag" data-i18n="hero.playerTag">ESCUCHA INMEDIATA · PRODUCCIÓN COMPLETA</span>
-              <h2 class="player-card-title">Paula Bail — 5 Minutos Más</h2>
-            </div>
-            <span class="eq-bars" aria-hidden="true">
-              <span></span><span></span><span></span><span></span>
+        <!-- Reproductor Editorial con Vinilo Animado: Milandí — Body and Soul -->
+        <aside class="hero-player-card spotlight-card reveal reveal-delay-1" id="heroPlayerCard" aria-label="Reproductor destacado">
+          <div class="hero-player-header">
+            <span class="hero-player-badge" id="heroPlayerBadge" data-i18n="hero.playerTag">Escucha inmediata · Jazz, Bajo &amp; Mezcla</span>
+            <span class="eq-bars" id="heroEqBars" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span>
             </span>
           </div>
 
-          <div class="spotify-embed-wrap">
-            <iframe
-              style="border-radius:12px"
-              src="https://open.spotify.com/embed/track/5onWCv4FoqZCsAH7SjItfY?utm_source=generator&theme=0"
-              width="100%"
-              height="152"
-              frameborder="0"
-              allowfullscreen=""
-              allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-              loading="eager"
-              title="Paula Bail - 5 Minutos Más en Spotify">
-            </iframe>
+          <div class="vinyl-showcase">
+            <div class="vinyl-wrap" id="heroVinylWrap">
+              <div class="vinyl-disc" aria-hidden="true">
+                <div class="vinyl-grooves"></div>
+                <div class="vinyl-label">
+                  <img src="assets/covers/milandi.jpg" alt="Milandí — Body and Soul" id="heroCoverImg" />
+                </div>
+                <div class="vinyl-spindle"></div>
+              </div>
+            </div>
+
+            <div class="vinyl-info">
+              <p class="vinyl-artist" id="heroTrackArtist">Milandí</p>
+              <h2 class="vinyl-title" id="heroTrackTitle">Body and Soul</h2>
+              <p class="vinyl-desc" id="heroTrackDesc">
+                Grabación en estudio del dúo Milandí, interpretación de bajo eléctrico en vivo y mezcla final respetando la dinámica natural del jazz.
+              </p>
+            </div>
+          </div>
+
+          <!-- Controles de estudio propios -->
+          <div class="studio-player hero-studio-player" data-audio-player data-src="assets/audio/body-and-soul.mp3" data-is-hero="true">
+            <button type="button" class="sp-play-btn" aria-label="Reproducir o pausar">
+              <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14v14l11-7-11-7z"/></svg>
+              <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+            </button>
+            <div class="sp-track-col">
+              <div class="sp-progress-wrap" role="slider" tabindex="0" aria-label="Progreso del audio" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                <div class="sp-waveform" aria-hidden="true"></div>
+                <div class="sp-progress-fill"></div>
+              </div>
+              <div class="sp-times">
+                <span class="sp-current">0:00</span>
+                <span class="sp-duration">--:--</span>
+              </div>
+            </div>
+            <audio preload="metadata" src="assets/audio/body-and-soul.mp3"></audio>
           </div>
 
           <div class="player-card-footer">
-            <p data-i18n="hero.playerDesc">
-              Producción completa, dirección creativa, arreglos, grabación y mezcla.
-            </p>
+            <span class="quick-label" data-i18n="hero.quickLabel">También en el portafolio:</span>
             <div class="quick-tracks">
+              <a href="#track-wigeon-disco-house-breakdown" class="quick-chip">▶ Disco House · YouTube</a>
               <a href="#track-paco-planetas-quiereme" class="quick-chip">▶ Quiéreme · Paco Planetas</a>
-              <a href="#track-milandi-body-and-soul" class="quick-chip">▶ Body &amp; Soul · Jazz/Bajo</a>
-              <a href="#track-swey-some-love" class="quick-chip">▶ Some Love · Swey</a>
+              <a href="#track-confuzze-cuerda-floja" class="quick-chip">▶ Confuzze · Demos</a>
             </div>
           </div>
         </aside>
       </div>
     </section>
 
-    <!-- Banda de credenciales / Diferenciadores -->
+    <!-- Banda editorial de diferenciadores -->
     <section class="proof-strip">
       <div class="container proof-grid">
-        <div class="proof-item">
-          <span class="proof-num">01</span>
+        <div class="proof-item reveal">
+          <span class="proof-roman" aria-hidden="true">I</span>
           <div>
             <strong data-i18n="proof.p1Title">Ingeniería + Musicalidad</strong>
-            <p data-i18n="proof.p1Desc">No son beats genéricos reciclados: armonía real, bajo eléctrico en vivo y criterios técnicos de ingeniería de sonido.</p>
+            <p data-i18n="proof.p1Desc">No son loops genéricos reciclados: armonía real, bajo y teclados en vivo, y criterio técnico de ingeniería de sonido.</p>
           </div>
         </div>
-        <div class="proof-item">
-          <span class="proof-num">02</span>
+        <div class="proof-item reveal reveal-delay-1">
+          <span class="proof-roman" aria-hidden="true">II</span>
           <div>
             <strong data-i18n="proof.p2Title">100% Remoto o Presencial</strong>
             <p data-i18n="proof.p2Desc">Flujo remoto ágil en español e inglés, o sesiones presenciales de voces e instrumentos en Zipaquirá / Sabana de Bogotá.</p>
           </div>
         </div>
-        <div class="proof-item">
-          <span class="proof-num">03</span>
+        <div class="proof-item reveal reveal-delay-2">
+          <span class="proof-roman" aria-hidden="true">III</span>
           <div>
             <strong data-i18n="proof.p3Title">Batería Híbrida o Acústica Real</strong>
-            <p data-i18n="proof.p3Desc">Baterías modernas con pocket orgánico incluidas, más opción de baterista de sesión en vivo para Funk, Jazz o Pop.</p>
+            <p data-i18n="proof.p3Desc">Grooves modernos con pocket orgánico y percusión latina en vivo, más opción de baterista de sesión multipista.</p>
           </div>
         </div>
       </div>
@@ -179,21 +207,21 @@
     <!-- PORTAFOLIO INTERACTIVO -->
     <section class="section" id="portafolio">
       <div class="container">
-        <div class="section-header">
+        <div class="section-header reveal">
           <div>
-            <span class="section-kicker" data-i18n="portfolio.kicker">TRABAJOS SELECCIONADOS</span>
-            <h2 class="section-title" data-i18n="portfolio.title">ESCUCHA EL PORTAFOLIO</h2>
+            <span class="section-kicker" data-i18n="portfolio.kicker">Trabajos Seleccionados</span>
+            <h2 class="section-title" data-i18n="portfolio.title">Escucha el <em>Portafolio</em></h2>
           </div>
           <p class="section-subtitle" data-i18n="portfolio.subtitle">
-            Reproduce mis producciones, grabaciones y mezclas directamente aquí sin salir de la página.
+            Reproduce mis producciones, breakdowns en YouTube, grabaciones de estudio y demos de banda directamente aquí.
           </p>
         </div>
 
-        <div class="filter-bar" role="tablist" aria-label="Filtrar portafolio">
-          <button type="button" class="filter-btn is-active" data-filter="all" data-i18n="portfolio.filterAll">Todos (9)</button>
-          <button type="button" class="filter-btn" data-filter="production" data-i18n="portfolio.filterProd">Producción (6)</button>
-          <button type="button" class="filter-btn" data-filter="mixing" data-i18n="portfolio.filterMix">Mezcla &amp; Grabación (2)</button>
-          <button type="button" class="filter-btn" data-filter="transcription" data-i18n="portfolio.filterTrans">Transcripción (1)</button>
+        <div class="filter-bar reveal" role="tablist" aria-label="Filtrar portafolio" id="portfolioFilters">
+          <button type="button" class="filter-btn is-active" data-filter="all">Todos</button>
+          <button type="button" class="filter-btn" data-filter="production">Producción</button>
+          <button type="button" class="filter-btn" data-filter="mixing">Mezcla &amp; Grabación</button>
+          <button type="button" class="filter-btn" data-filter="transcription">Transcripción</button>
         </div>
 
         <div class="portfolio-grid" id="portfolioGrid">
@@ -205,19 +233,19 @@
     <!-- PAQUETES DE PRODUCCIÓN Y PRECIOS ORIENTATIVOS -->
     <section class="section section-alt" id="paquetes">
       <div class="container">
-        <div class="section-header section-header-row">
+        <div class="section-header section-header-row reveal">
           <div>
-            <span class="section-kicker" data-i18n="packages.kicker">OFERTA CLARA Y TRANSPARENTE</span>
-            <h2 class="section-title" data-i18n="packages.title">PAQUETES DE PRODUCCIÓN</h2>
+            <span class="section-kicker" data-i18n="packages.kicker">Oferta Clara y Transparente</span>
+            <h2 class="section-title" data-i18n="packages.title">Paquetes de <em>Producción</em></h2>
             <p class="section-subtitle" data-i18n="packages.subtitle">
               Precios orientativos de partida. Cada canción tiene sus propias necesidades: elige un punto de partida y ajustamos el presupuesto exacto a tu proyecto.
             </p>
           </div>
 
           <div class="currency-switch" role="group" aria-label="Moneda">
-            <span class="currency-label" data-i18n="packages.currencyLabel">Moneda:</span>
-            <button type="button" class="curr-btn is-active" data-currency="COP">COP $</button>
-            <button type="button" class="curr-btn" data-currency="USD">USD $</button>
+            <span class="currency-label" data-i18n="packages.currencyLabel">Moneda</span>
+            <button type="button" class="curr-btn is-active" data-currency="COP">COP</button>
+            <button type="button" class="curr-btn" data-currency="USD">USD</button>
           </div>
         </div>
 
@@ -225,11 +253,11 @@
           <!-- Renderizado dinámicamente desde data.js -->
         </div>
 
-        <!-- Extras opcionales (Batería acústica real, Partitura DNDA, Voces en Zipaquirá) -->
-        <div class="addons-panel">
+        <!-- Extras opcionales -->
+        <div class="addons-panel reveal">
           <div class="addons-header">
-            <h3 data-i18n="packages.addonsTitle">EXTRAS OPCIONALES PARA POTENCIAR TU PRODUCCIÓN</h3>
-            <p data-i18n="packages.addonsSub">Agrégales a cualquier paquete según lo que pida tu canción.</p>
+            <h3 data-i18n="packages.addonsTitle">Extras opcionales para elevar tu canción</h3>
+            <p data-i18n="packages.addonsSub">Agrégalos a cualquier paquete según lo que pida tu producción.</p>
           </div>
           <div class="addons-grid" id="addonsGrid">
             <!-- Renderizado dinámicamente desde data.js -->
@@ -237,10 +265,10 @@
         </div>
 
         <!-- Servicios técnicos complementarios -->
-        <div class="secondary-services">
+        <div class="secondary-services reveal">
           <div class="secondary-header">
-            <span class="section-kicker" data-i18n="secondary.kicker">OTRAS ÁREAS DE WIGEON</span>
-            <h3 data-i18n="secondary.title">SERVICIOS TÉCNICOS &amp; COMPLEMENTARIOS</h3>
+            <span class="section-kicker" data-i18n="secondary.kicker">Otras Áreas de WIGEON</span>
+            <h3 data-i18n="secondary.title">Servicios Técnicos &amp; Complementarios</h3>
           </div>
           <div class="secondary-grid" id="secondaryGrid">
             <!-- Renderizado dinámicamente desde data.js -->
@@ -249,13 +277,13 @@
       </div>
     </section>
 
-    <!-- PROCESO DE TRABAJO (4 PASOS CLAROS) -->
+    <!-- PROCESO DE TRABAJO -->
     <section class="section" id="proceso">
       <div class="container">
-        <div class="section-header">
+        <div class="section-header reveal">
           <div>
-            <span class="section-kicker" data-i18n="process.kicker">CÓMO TRABAJAMOS</span>
-            <h2 class="section-title" data-i18n="process.title">TU CANCIÓN EN 4 PASOS SIMPLES</h2>
+            <span class="section-kicker" data-i18n="process.kicker">Cómo Trabajamos</span>
+            <h2 class="section-title" data-i18n="process.title">Tu canción en <em>4 pasos</em> simples</h2>
           </div>
           <p class="section-subtitle" data-i18n="process.subtitle">
             Un proceso transparente y sin sorpresas para que disfrutes crear tu música y sepas exactamente qué esperar en cada etapa.
@@ -263,23 +291,23 @@
         </div>
 
         <div class="steps-grid">
-          <article class="step-card">
-            <span class="step-num">01</span>
+          <article class="step-card spotlight-card reveal">
+            <span class="step-num">I</span>
             <h3 data-i18n="process.s1Title">Maqueta y Referencias</h3>
             <p data-i18n="process.s1Desc">Me envías tu nota de voz, demo en guitarra/piano o pistas, más 1–2 referencias en Spotify. Definimos estética, tempo, tono y cotización exacta.</p>
           </article>
-          <article class="step-card">
-            <span class="step-num">02</span>
+          <article class="step-card spotlight-card reveal reveal-delay-1">
+            <span class="step-num">II</span>
             <h3 data-i18n="process.s2Title">Pre-producción y Groove</h3>
             <p data-i18n="process.s2Desc">Con el 50% de anticipo construyo la estructura, armonía y maqueta de producción para que apruebes el vibe antes de cerrar detalles.</p>
           </article>
-          <article class="step-card">
-            <span class="step-num">03</span>
+          <article class="step-card spotlight-card reveal reveal-delay-2">
+            <span class="step-num">III</span>
             <h3 data-i18n="process.s3Title">Grabación y Producción</h3>
-            <p data-i18n="process.s3Desc">Grabamos instrumentos reales (bajo eléctrico, guitarras, teclados) y voces — presencialmente en Zipaquirá o de forma remota con mi guía técnica.</p>
+            <p data-i18n="process.s3Desc">Grabamos instrumentos reales (bajo eléctrico, teclados, guitarras, percusión latina) y voces — presencialmente en Zipaquirá o de forma remota con mi guía técnica.</p>
           </article>
-          <article class="step-card">
-            <span class="step-num">04</span>
+          <article class="step-card spotlight-card reveal reveal-delay-3">
+            <span class="step-num">IV</span>
             <h3 data-i18n="process.s4Title">Mezcla, Revisiones y Entrega</h3>
             <p data-i18n="process.s4Desc">Hacemos la mezcla y mastering con tus rondas de revisión. Al quedar 100% feliz, completas el 50% restante y recibes todos los WAV y stems listos para lanzar.</p>
           </article>
@@ -290,15 +318,15 @@
     <!-- SOBRE MARTÍN -->
     <section class="section section-alt" id="martin">
       <div class="container about-grid">
-        <div class="about-visual">
+        <div class="about-visual reveal">
           <div class="martin-carousel" id="martinCarousel" aria-label="Galería de fotos de Martín y Home Studio">
             <figure class="studio-frame carousel-stage">
-              <img src="assets/martin/martin-1.jpg" alt="Martín — Fundador de WIGEON PRODUCTIONS" class="carousel-main-img" id="carouselMainImg" />
+              <img src="assets/martin/martin-avatar-2026.jpg" alt="Martín — Fundador de WIGEON PRODUCTIONS" class="carousel-main-img" id="carouselMainImg" />
               <button type="button" class="carousel-nav carousel-prev" id="carouselPrev" aria-label="Foto anterior">‹</button>
               <button type="button" class="carousel-nav carousel-next" id="carouselNext" aria-label="Foto siguiente">›</button>
               <figcaption class="studio-badge">
-                <span class="mono-tag" id="carouselTag">MARTÍN · FUNDADOR DE WIGEON</span>
-                <strong id="carouselCaption">Ingeniero de sonido y productor musical en sesión</strong>
+                <span class="studio-badge-tag" id="carouselTag">MARTÍN · FUNDADOR DE WIGEON</span>
+                <strong id="carouselCaption">Ingeniero de sonido, multiinstrumentista y productor musical</strong>
               </figcaption>
             </figure>
             <div class="carousel-thumbs" id="carouselThumbs" role="tablist" aria-label="Seleccionar fotografía">
@@ -307,27 +335,30 @@
           </div>
         </div>
 
-        <div class="about-copy">
-          <span class="section-kicker" data-i18n="about.kicker">FUNDADOR DE WIGEON</span>
-          <h2 class="section-title" data-i18n="about.title">HOLA, SOY MARTÍN</h2>
+        <div class="about-copy reveal reveal-delay-1">
+          <span class="section-kicker" data-i18n="about.kicker">Fundador de WIGEON</span>
+          <h2 class="section-title" data-i18n="about.title">Hola, soy <em>Martín</em></h2>
           <p class="about-role" data-i18n="about.role">Ingeniero de Sonido · Músico Multiinstrumentista · Productor Musical</p>
 
           <p data-i18n="about.p1">
-            Mi trabajo nace de unir dos mundos que normalmente van separados: la formación técnica como <strong>ingeniero de sonido</strong> y la sensibilidad de toda una vida como <strong>músico multiinstrumentista</strong>.
+            Mi trabajo nace de unir dos mundos que normalmente van separados: la formación técnica como <strong>ingeniero de sonido</strong> y la sensibilidad de toda una vida como <strong>músico multiinstrumentista</strong> (teclados, bajo eléctrico, guitarras y percusión latina).
           </p>
           <p data-i18n="about.p2">
-            En WIGEON me enfoco en ayudar a artistas independientes de <strong>Pop, R&amp;B, Funk y Jazz</strong> a llevar sus ideas desde una simple grabación en el celular hasta canciones terminadas con groove auténtico, arreglos con identidad y sonido competitivo para plataformas digitales.
+            En WIGEON ayudo a artistas independientes y bandas de <strong>Pop, R&amp;B, Funk, Jazz y House</strong> a llevar sus ideas desde una simple nota de voz hasta canciones con groove auténtico, armonía rica y sonido competitivo para plataformas digitales.
           </p>
           <p data-i18n="about.p3">
             Trabajo desde mi home studio en <strong>Zipaquirá (Sabana de Bogotá)</strong> colaborando tanto presencialmente con artistas de la región como de forma 100% remota con músicos de toda Latinoamérica, Estados Unidos y Europa.
           </p>
 
           <div class="about-links">
+            <a href="https://www.youtube.com/watch?v=1FONF5wKjoM" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              YouTube Breakdown
+            </a>
             <a href="https://www.instagram.com/wigeon_productions/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
               Instagram @wigeon_productions
             </a>
             <a href="https://www.instagram.com/wigeonb/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
-              @wigeonb (Personal)
+              @wigeonb
             </a>
           </div>
         </div>
@@ -337,13 +368,13 @@
     <!-- PREGUNTAS FRECUENTES -->
     <section class="section" id="faq">
       <div class="container container-narrow">
-        <div class="section-header">
+        <div class="section-header reveal">
           <div>
-            <span class="section-kicker" data-i18n="faq.kicker">DUDAS FRECUENTES</span>
-            <h2 class="section-title" data-i18n="faq.title">ANTES DE EMPEZAR</h2>
+            <span class="section-kicker" data-i18n="faq.kicker">Dudas Frecuentes</span>
+            <h2 class="section-title" data-i18n="faq.title">Antes de <em>empezar</em></h2>
           </div>
         </div>
-        <div class="faq-list" id="faqList">
+        <div class="faq-list reveal" id="faqList">
           <!-- Renderizado dinámicamente desde data.js -->
         </div>
       </div>
@@ -352,9 +383,9 @@
     <!-- COTIZADOR INTERACTIVO & CONTACTO -->
     <section class="section section-cta" id="cotizar">
       <div class="container quote-grid">
-        <div class="quote-intro">
-          <span class="section-kicker" data-i18n="quote.kicker">EMPECEMOS TU PROYECTO</span>
-          <h2 class="section-title" data-i18n="quote.title">COTIZA TU CANCIÓN SIN COMPROMISO</h2>
+        <div class="quote-intro reveal">
+          <span class="section-kicker" data-i18n="quote.kicker">Empecemos tu Proyecto</span>
+          <h2 class="section-title" data-i18n="quote.title">Cotiza tu canción <em>sin compromiso</em></h2>
           <p data-i18n="quote.lead">
             Cuéntame qué tienes en mente. Selecciona el paquete y los extras que te interesan para ver un estimado orientativo y enviarme tu resumen directo por WhatsApp en un clic.
           </p>
@@ -374,17 +405,17 @@
                 <span>@wigeon_productions</span>
               </div>
             </a>
-            <a href="tel:+573125710446" class="channel-card">
-              <span class="channel-icon" aria-hidden="true">📞</span>
+            <a href="https://www.youtube.com/watch?v=1FONF5wKjoM" target="_blank" rel="noopener noreferrer" class="channel-card">
+              <span class="channel-icon" aria-hidden="true">▶</span>
               <div>
-                <strong data-i18n="quote.callLabel">Llamada / Colombia</strong>
-                <span>+57 312 571 0446</span>
+                <strong>YouTube</strong>
+                <span data-i18n="quote.ytSub">Breakdowns &amp; Producción</span>
               </div>
             </a>
           </div>
         </div>
 
-        <form class="quote-form" id="quoteForm">
+        <form class="quote-form spotlight-card reveal reveal-delay-1" id="quoteForm">
           <div class="form-row">
             <div class="form-field">
               <label for="artistName" data-i18n="quote.nameLabel">Tu nombre o proyecto artístico *</label>
@@ -395,7 +426,7 @@
               <select id="artistGenre" name="artistGenre">
                 <option value="Pop / Indie Pop">Pop / Indie Pop</option>
                 <option value="R&B / Neo-Soul">R&amp;B / Neo-Soul</option>
-                <option value="Funk / Groove">Funk / Groove</option>
+                <option value="Funk / Disco House">Funk / Disco House</option>
                 <option value="Jazz / Fusión">Jazz / Fusión</option>
                 <option value="Otro género">Otro / Fusión</option>
               </select>
@@ -423,12 +454,12 @@
 
           <div class="form-field">
             <label for="projectNotes" data-i18n="quote.notesLabel">Cuéntame brevemente sobre tu canción</label>
-            <textarea id="projectNotes" name="projectNotes" rows="3" placeholder="Tengo una nota de voz con guitarra y busco un sonido tipo..." ></textarea>
+            <textarea id="projectNotes" name="projectNotes" rows="3" placeholder="Tengo una nota de voz con guitarra y busco un sonido tipo..."></textarea>
           </div>
 
           <div class="estimate-box">
             <div>
-              <span class="estimate-label" data-i18n="quote.estimateLabel">Estimado orientativo:</span>
+              <span class="estimate-label" data-i18n="quote.estimateLabel">Estimado orientativo</span>
               <strong class="estimate-value" id="estimateValue">$1.100.000 COP</strong>
             </div>
             <span class="estimate-note" data-i18n="quote.estimateNote">50% anticipo · 50% entrega final</span>
@@ -437,7 +468,7 @@
           <div class="form-actions">
             <button type="submit" class="btn btn-primary btn-lg btn-full">
               <span data-i18n="quote.submitWA">Enviar cotización por WhatsApp</span>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
             </button>
             <button type="button" class="btn btn-ghost btn-full" id="copyBriefBtn" data-i18n="quote.copyBtn">
               Copiar resumen (para Instagram DM o correo)
@@ -453,11 +484,12 @@
     <div class="container footer-inner">
       <div class="footer-brand">
         <strong>WIGEON PRODUCTIONS</strong>
-        <span data-i18n="footer.tagline">Music &amp; Audio · Pop · R&amp;B · Funk · Jazz</span>
+        <span data-i18n="footer.tagline">Music &amp; Audio · Pop · R&amp;B · Funk · Jazz · House</span>
       </div>
       <div class="footer-links">
         <a href="#portafolio" data-i18n="nav.portfolio">Portafolio</a>
         <a href="#paquetes" data-i18n="nav.packages">Paquetes</a>
+        <a href="https://www.youtube.com/watch?v=1FONF5wKjoM" target="_blank" rel="noopener noreferrer">YouTube</a>
         <a href="https://www.instagram.com/wigeon_productions/" target="_blank" rel="noopener noreferrer">Instagram</a>
         <a href="https://wa.me/573125710446" target="_blank" rel="noopener noreferrer">WhatsApp</a>
       </div>

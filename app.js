@@ -1,5 +1,6 @@
 /**
- * WIGEON PRODUCTIONS — Lógica interactiva (Bilingüe ES/EN, COP/USD, Portafolio y Cotizador)
+ * WIGEON PRODUCTIONS — Lógica Interactiva & Experiencia de Estudio
+ * Bilingüe ES/EN · COP/USD · Reproductor propio con Vinilo · YouTube Facade · Animaciones
  */
 (function () {
   const DATA = window.WIGEON_DATA;
@@ -13,84 +14,84 @@
       "nav.quote": "Cotizar",
       "nav.cta": "Cotizar canción",
 
-      "hero.eyebrow": "POP · R&B · FUNK · JAZZ · PRODUCCIÓN MUSICAL",
-      "hero.title": "DE NOTA DE VOZ A CANCIÓN LISTA PARA SPOTIFY",
-      "hero.lead": "Producción musical, arreglos, bajo en vivo y mezcla para artistas de <strong>Pop, R&B, Funk y Jazz</strong>. Combino formación en ingeniería de sonido y musicalidad real para que tu proyecto tenga groove, carácter y claridad comercial.",
+      "hero.eyebrow": "Pop · R&B · Funk · Jazz · Disco House",
+      "hero.title": "De nota de voz a canción <em>lista para sonar</em> en grande.",
+      "hero.lead": "Producción musical, arreglos, bajo y teclados en vivo, y mezcla para artistas de <strong>Pop, R&amp;B, Funk, Jazz y House</strong>. Uno formación en ingeniería de sonido con musicalidad real para que tu música tenga groove, carácter y claridad comercial.",
       "hero.ctaListen": "Escuchar Portafolio",
       "hero.ctaQuote": "Cotizar mi proyecto",
       "hero.metaLocLabel": "Modalidad",
       "hero.metaLocValue": "Remoto Mundial (ES/EN) · Zipaquirá / Bogotá",
       "hero.metaCredLabel": "Trayectoria",
-      "hero.metaCredValue": "Spotify · YouTube · 2.º Lugar GENFEST 2023",
-      "hero.playerTag": "ESCUCHA INMEDIATA · PRODUCCIÓN COMPLETA",
-      "hero.playerDesc": "Producción completa, dirección creativa, arreglos, grabación y mezcla.",
+      "hero.metaCredValue": "YouTube · Spotify · 2.º Lugar GENFEST 2023",
+      "hero.playerTag": "Escucha inmediata · Jazz, Bajo & Mezcla",
+      "hero.quickLabel": "También en el portafolio:",
 
       "proof.p1Title": "Ingeniería + Musicalidad",
-      "proof.p1Desc": "No son beats genéricos reciclados: armonía real, bajo eléctrico en vivo y criterios técnicos de ingeniería de sonido.",
+      "proof.p1Desc": "No son loops genéricos reciclados: armonía real, bajo y teclados en vivo, y criterio técnico de ingeniería de sonido.",
       "proof.p2Title": "100% Remoto o Presencial",
       "proof.p2Desc": "Flujo remoto ágil en español e inglés, o sesiones presenciales de voces e instrumentos en Zipaquirá / Sabana de Bogotá.",
       "proof.p3Title": "Batería Híbrida o Acústica Real",
-      "proof.p3Desc": "Baterías modernas con pocket orgánico incluidas, más opción de baterista de sesión en vivo para Funk, Jazz o Pop.",
+      "proof.p3Desc": "Grooves modernos con pocket orgánico y percusión latina en vivo, más opción de baterista de sesión multipista.",
 
-      "portfolio.kicker": "TRABAJOS SELECCIONADOS",
-      "portfolio.title": "ESCUCHA EL PORTAFOLIO",
-      "portfolio.subtitle": "Reproduce mis producciones, grabaciones y mezclas directamente aquí sin salir de la página.",
-      "portfolio.filterAll": "Todos (9)",
-      "portfolio.filterProd": "Producción (6)",
-      "portfolio.filterMix": "Mezcla & Grabación (2)",
-      "portfolio.filterTrans": "Transcripción (1)",
+      "portfolio.kicker": "Trabajos Seleccionados",
+      "portfolio.title": "Escucha el <em>Portafolio</em>",
+      "portfolio.subtitle": "Reproduce mis producciones, breakdowns en YouTube, grabaciones de estudio y demos de banda directamente aquí.",
 
-      "packages.kicker": "OFERTA CLARA Y TRANSPARENTE",
-      "packages.title": "PAQUETES DE PRODUCCIÓN",
+      "packages.kicker": "Oferta Clara y Transparente",
+      "packages.title": "Paquetes de <em>Producción</em>",
       "packages.subtitle": "Precios orientativos de partida. Cada canción tiene sus propias necesidades: elige un punto de partida y ajustamos el presupuesto exacto a tu proyecto.",
-      "packages.currencyLabel": "Moneda:",
+      "packages.currencyLabel": "Moneda",
       "packages.from": "Desde",
       "packages.choose": "Cotizar este paquete",
-      "packages.addonsTitle": "EXTRAS OPCIONALES PARA POTENCIAR TU PRODUCCIÓN",
-      "packages.addonsSub": "Agrégalos a cualquier paquete según lo que pida tu canción.",
+      "packages.addonsTitle": "Extras opcionales para elevar tu canción",
+      "packages.addonsSub": "Agrégalos a cualquier paquete según lo que pida tu producción.",
 
-      "secondary.kicker": "OTRAS ÁREAS DE WIGEON",
-      "secondary.title": "SERVICIOS TÉCNICOS & COMPLEMENTARIOS",
+      "secondary.kicker": "Otras Áreas de WIGEON",
+      "secondary.title": "Servicios Técnicos & Complementarios",
 
-      "process.kicker": "CÓMO TRABAJAMOS",
-      "process.title": "TU CANCIÓN EN 4 PASOS SIMPLES",
+      "process.kicker": "Cómo Trabajamos",
+      "process.title": "Tu canción en <em>4 pasos</em> simples",
       "process.subtitle": "Un proceso transparente y sin sorpresas para que disfrutes crear tu música y sepas exactamente qué esperar en cada etapa.",
       "process.s1Title": "Maqueta y Referencias",
       "process.s1Desc": "Me envías tu nota de voz, demo en guitarra/piano o pistas, más 1–2 referencias en Spotify. Definimos estética, tempo, tono y cotización exacta.",
       "process.s2Title": "Pre-producción y Groove",
       "process.s2Desc": "Con el 50% de anticipo construyo la estructura, armonía y maqueta de producción para que apruebes el vibe antes de cerrar detalles.",
       "process.s3Title": "Grabación y Producción",
-      "process.s3Desc": "Grabamos instrumentos reales (bajo eléctrico, guitarras, teclados) y voces — presencialmente en Zipaquirá o de forma remota con mi guía técnica.",
+      "process.s3Desc": "Grabamos instrumentos reales (bajo eléctrico, teclados, guitarras, percusión latina) y voces — presencialmente en Zipaquirá o de forma remota con mi guía técnica.",
       "process.s4Title": "Mezcla, Revisiones y Entrega",
       "process.s4Desc": "Hacemos la mezcla y mastering con tus rondas de revisión. Al quedar 100% feliz, completas el 50% restante y recibes todos los WAV y stems listos para lanzar.",
 
-      "about.kicker": "FUNDADOR DE WIGEON",
-      "about.title": "HOLA, SOY MARTÍN",
+      "about.kicker": "Fundador de WIGEON",
+      "about.title": "Hola, soy <em>Martín</em>",
       "about.role": "Ingeniero de Sonido · Músico Multiinstrumentista · Productor Musical",
-      "about.p1": "Mi trabajo nace de unir dos mundos que normalmente van separados: la formación técnica como <strong>ingeniero de sonido</strong> y la sensibilidad de toda una vida como <strong>músico multiinstrumentista</strong>.",
-      "about.p2": "En WIGEON me enfoco en ayudar a artistas independientes de <strong>Pop, R&B, Funk y Jazz</strong> a llevar sus ideas desde una simple grabación en el celular hasta canciones terminadas con groove auténtico, arreglos con identidad y sonido competitivo para plataformas digitales.",
+      "about.p1": "Mi trabajo nace de unir dos mundos que normalmente van separados: la formación técnica como <strong>ingeniero de sonido</strong> y la sensibilidad de toda una vida como <strong>músico multiinstrumentista</strong> (teclados, bajo eléctrico, guitarras y percusión latina).",
+      "about.p2": "En WIGEON ayudo a artistas independientes y bandas de <strong>Pop, R&amp;B, Funk, Jazz y House</strong> a llevar sus ideas desde una simple nota de voz hasta canciones con groove auténtico, armonía rica y sonido competitivo para plataformas digitales.",
       "about.p3": "Trabajo desde mi home studio en <strong>Zipaquirá (Sabana de Bogotá)</strong> colaborando tanto presencialmente con artistas de la región como de forma 100% remota con músicos de toda Latinoamérica, Estados Unidos y Europa.",
 
-      "faq.kicker": "DUDAS FRECUENTES",
-      "faq.title": "ANTES DE EMPEZAR",
+      "faq.kicker": "Dudas Frecuentes",
+      "faq.title": "Antes de <em>empezar</em>",
 
-      "quote.kicker": "EMPECEMOS TU PROYECTO",
-      "quote.title": "COTIZA TU CANCIÓN SIN COMPROMISO",
+      "quote.kicker": "Empecemos tu Proyecto",
+      "quote.title": "Cotiza tu canción <em>sin compromiso</em>",
       "quote.lead": "Cuéntame qué tienes en mente. Selecciona el paquete y los extras que te interesan para ver un estimado orientativo y enviarme tu resumen directo por WhatsApp en un clic.",
-      "quote.callLabel": "Llamada / Colombia",
+      "quote.ytSub": "Breakdowns & Producción",
       "quote.nameLabel": "Tu nombre o proyecto artístico *",
       "quote.genreLabel": "Género principal",
       "quote.serviceLabel": "¿Qué servicio necesitas?",
       "quote.addonsLabel": "Extras opcionales",
       "quote.demoLabel": "Link a tu maqueta o referencia en Spotify (opcional)",
       "quote.notesLabel": "Cuéntame brevemente sobre tu canción",
-      "quote.estimateLabel": "Estimado orientativo:",
+      "quote.estimateLabel": "Estimado orientativo",
       "quote.estimateNote": "50% anticipo · 50% entrega final",
       "quote.submitWA": "Enviar cotización por WhatsApp",
       "quote.copyBtn": "Copiar resumen (para Instagram DM o correo)",
 
-      "footer.tagline": "Music & Audio · Pop · R&B · Funk · Jazz",
+      "footer.tagline": "Music & Audio · Pop · R&B · Funk · Jazz · House",
 
+      "filter.all": "Todos",
+      "filter.production": "Producción",
+      "filter.mixing": "Mezcla & Grabación",
+      "filter.transcription": "Transcripción",
       "play.click": "Reproducir muestra aquí",
       "play.sub": "Audio embebido · sin salir de la web",
       "play.transTitle": "Transcripción de álbum completo",
@@ -106,84 +107,84 @@
       "nav.quote": "Get a Quote",
       "nav.cta": "Start a Track",
 
-      "hero.eyebrow": "POP · R&B · FUNK · JAZZ · MUSIC PRODUCTION",
-      "hero.title": "FROM VOICE MEMO TO RELEASE-READY SONG",
-      "hero.lead": "Custom music production, arrangements, live electric bass, and mixing for <strong>Pop, R&B, Funk &amp; Jazz</strong> artists. Combining sound engineering precision with real musicianship so your music has groove, soul, and streaming clarity.",
+      "hero.eyebrow": "Pop · R&B · Funk · Jazz · Disco House",
+      "hero.title": "From voice memo to a track <em>built to stand out</em>.",
+      "hero.lead": "Custom music production, arrangements, live bass & keys, and mixing for <strong>Pop, R&amp;B, Funk, Jazz &amp; House</strong> artists. Blending sound engineering precision with real musicianship for groove, warmth, and commercial clarity.",
       "hero.ctaListen": "Listen to Portfolio",
       "hero.ctaQuote": "Quote Your Project",
       "hero.metaLocLabel": "Workflow",
       "hero.metaLocValue": "Remote Worldwide (EN/ES) · Colombia",
       "hero.metaCredLabel": "Credits",
-      "hero.metaCredValue": "Spotify · YouTube · 2nd Place GENFEST 2023",
-      "hero.playerTag": "INSTANT LISTEN · FULL PRODUCTION",
-      "hero.playerDesc": "Full production, creative direction, arrangement, recording, and mixing.",
+      "hero.metaCredValue": "YouTube · Spotify · 2nd Place GENFEST 2023",
+      "hero.playerTag": "Instant Listen · Jazz, Bass & Mix",
+      "hero.quickLabel": "Also in the portfolio:",
 
       "proof.p1Title": "Engineering + Musicianship",
-      "proof.p1Desc": "Never recycled generic loops: real harmony, live electric bass, and trained sound engineering standards.",
+      "proof.p1Desc": "Never recycled loops: real harmony, live bass and keys, and trained sound engineering standards.",
       "proof.p2Title": "Seamless Remote Worldwide",
       "proof.p2Desc": "Smooth bilingual workflow (EN/ES) for international artists, plus in-person vocal/instrument sessions near Bogotá.",
       "proof.p3Title": "Hybrid or Live Acoustic Drums",
-      "proof.p3Desc": "Pocket-driven modern drums included, plus vetted live session drummer recording available for Funk, Jazz, or Pop.",
+      "proof.p3Desc": "Pocket-driven modern drums and live Latin percussion, plus vetted multitrack live session drummer recording.",
 
-      "portfolio.kicker": "SELECTED WORKS",
-      "portfolio.title": "LISTEN TO THE PORTFOLIO",
-      "portfolio.subtitle": "Stream my productions, studio recordings, and mixes right here without leaving the page.",
-      "portfolio.filterAll": "All (9)",
-      "portfolio.filterProd": "Production (6)",
-      "portfolio.filterMix": "Mix & Recording (2)",
-      "portfolio.filterTrans": "Transcription (1)",
+      "portfolio.kicker": "Selected Works",
+      "portfolio.title": "Listen to the <em>Portfolio</em>",
+      "portfolio.subtitle": "Stream my productions, YouTube breakdowns, studio recordings, and band demos right here.",
 
-      "packages.kicker": "CLEAR & TRANSPARENT PRICING",
-      "packages.title": "PRODUCTION PACKAGES",
+      "packages.kicker": "Clear & Transparent Pricing",
+      "packages.title": "Production <em>Packages</em>",
       "packages.subtitle": "Starting rates to help you plan. Every song is unique — choose a starting point and we'll tailor the exact quote to your track.",
-      "packages.currencyLabel": "Currency:",
+      "packages.currencyLabel": "Currency",
       "packages.from": "Starting at",
       "packages.choose": "Quote this package",
-      "packages.addonsTitle": "OPTIONAL ADD-ONS TO ELEVATE YOUR TRACK",
+      "packages.addonsTitle": "Optional add-ons to elevate your track",
       "packages.addonsSub": "Add any of these to your production package.",
 
-      "secondary.kicker": "ADDITIONAL WIGEON SERVICES",
-      "secondary.title": "TECHNICAL & SPECIALTY AUDIO",
+      "secondary.kicker": "Additional WIGEON Services",
+      "secondary.title": "Technical & Specialty Audio",
 
-      "process.kicker": "HOW IT WORKS",
-      "process.title": "YOUR SONG IN 4 SIMPLE STEPS",
+      "process.kicker": "How It Works",
+      "process.title": "Your song in <em>4 simple</em> steps",
       "process.subtitle": "A clear, collaborative workflow with zero guesswork from rough idea to streaming master.",
       "process.s1Title": "Demo & References",
       "process.s1Desc": "Send me your voice memo, guitar/piano demo, or stems plus 1–2 Spotify references. We lock direction, key, tempo, and exact quote.",
       "process.s2Title": "Pre-Production & Groove",
       "process.s2Desc": "With a 50% deposit, I build the structure, harmony, and groove sketch so you approve the musical vibe early.",
       "process.s3Title": "Tracking & Production",
-      "process.s3Desc": "We layer live electric bass, organic instruments, and vocals — seamlessly remote with my vocal guidance or in-studio.",
+      "process.s3Desc": "We track live electric bass, keys, guitars, organic Latin percussion, and vocals — seamlessly remote or in-studio.",
       "process.s4Title": "Mix, Revisions & Delivery",
       "process.s4Desc": "Detailed mixing & mastering with your revision rounds. Once you love it, complete the final 50% and receive final WAVs & stems.",
 
-      "about.kicker": "FOUNDER OF WIGEON",
-      "about.title": "HI, I'M MARTÍN",
+      "about.kicker": "Founder of WIGEON",
+      "about.title": "Hi, I'm <em>Martín</em>",
       "about.role": "Sound Engineer · Multi-Instrumentalist · Music Producer",
-      "about.p1": "My work bridges two worlds that are too often separated: formal training as a <strong>sound engineer</strong> and lifelong instincts as a <strong>multi-instrumentalist musician</strong>.",
-      "about.p2": "At WIGEON, I help independent <strong>Pop, R&B, Funk, and Jazz</strong> artists turn rough phone memos and ideas into finished records with authentic pocket, musical depth, and commercial polish.",
+      "about.p1": "My work bridges two worlds that are too often separated: formal training as a <strong>sound engineer</strong> and lifelong instincts as a <strong>multi-instrumentalist musician</strong> (keyboards, electric bass, guitars, and live Latin percussion).",
+      "about.p2": "At WIGEON, I help independent artists and bands in <strong>Pop, R&amp;B, Funk, Jazz, and House</strong> turn rough demos into finished tracks with authentic pocket, musical depth, and commercial polish.",
       "about.p3": "Based out of my home studio in <strong>Zipaquirá (Bogotá area, Colombia)</strong>, I collaborate remotely with artists across the US, Europe, and Latin America, as well as in-person with local vocalists and musicians.",
 
-      "faq.kicker": "COMMON QUESTIONS",
-      "faq.title": "BEFORE WE START",
+      "faq.kicker": "Common Questions",
+      "faq.title": "Before we <em>start</em>",
 
-      "quote.kicker": "LET'S BUILD YOUR TRACK",
-      "quote.title": "GET A CUSTOM QUOTE",
+      "quote.kicker": "Let's Build Your Track",
+      "quote.title": "Get a custom <em>quote</em>",
       "quote.lead": "Tell me about your song. Pick a package and any add-ons below to see an instant estimate and send your project brief straight to WhatsApp in one click.",
-      "quote.callLabel": "Phone / Colombia",
+      "quote.ytSub": "Breakdowns & Production",
       "quote.nameLabel": "Your name or artist project *",
       "quote.genreLabel": "Main genre",
       "quote.serviceLabel": "Which service do you need?",
       "quote.addonsLabel": "Optional add-ons",
       "quote.demoLabel": "Link to your demo or Spotify reference (optional)",
       "quote.notesLabel": "Tell me briefly about your song",
-      "quote.estimateLabel": "Estimated starting range:",
+      "quote.estimateLabel": "Estimated starting range",
       "quote.estimateNote": "50% deposit · 50% upon final approval",
       "quote.submitWA": "Send Quote via WhatsApp",
       "quote.copyBtn": "Copy summary (for Instagram DM or email)",
 
-      "footer.tagline": "Music & Audio · Pop · R&B · Funk · Jazz",
+      "footer.tagline": "Music & Audio · Pop · R&B · Funk · Jazz · House",
 
+      "filter.all": "All",
+      "filter.production": "Production",
+      "filter.mixing": "Mix & Recording",
+      "filter.transcription": "Transcription",
       "play.click": "Play audio sample here",
       "play.sub": "Embedded preview · no external tab needed",
       "play.transTitle": "Full album transcription",
@@ -193,13 +194,16 @@
     }
   };
 
-  // Detecta idioma por ?lang=en / localStorage / default es
+  // Idioma inicial por URL (?lang=en) / localStorage / default ES
   const params = new URLSearchParams(window.location.search);
   const urlLang = params.get("lang");
   const savedLang = localStorage.getItem("wigeon_lang");
   let currentLang = (urlLang === "en" || urlLang === "es") ? urlLang : (savedLang || "es");
   let currentCurrency = currentLang === "en" ? "USD" : "COP";
   let currentFilter = "all";
+
+  // Control global de audio: solo 1 track suena a la vez
+  let activeAudioPlayer = null;
 
   function t(key) {
     return (I18N[currentLang] && I18N[currentLang][key]) || key;
@@ -212,19 +216,138 @@
     return `$${cop.toLocaleString("es-CO")} COP`;
   }
 
+  function formatTime(secs) {
+    if (!Number.isFinite(secs) || secs < 0) return "0:00";
+    const m = Math.floor(secs / 60);
+    const s = Math.floor(secs % 60);
+    return `${m}:${s < 10 ? "0" : ""}${s}`;
+  }
+
+  function syncHeroVisuals(isPlaying) {
+    const vinyl = document.getElementById("heroVinylWrap");
+    const eq = document.getElementById("heroEqBars");
+    if (vinyl) vinyl.classList.toggle("is-playing", isPlaying);
+    if (eq) eq.classList.toggle("is-playing", isPlaying);
+  }
+
+  function bindStudioPlayers(root = document) {
+    root.querySelectorAll("[data-audio-player]").forEach((playerEl) => {
+      if (playerEl.dataset.bound === "1") return;
+      playerEl.dataset.bound = "1";
+
+      const audio = playerEl.querySelector("audio");
+      const btn = playerEl.querySelector(".sp-play-btn");
+      const progressWrap = playerEl.querySelector(".sp-progress-wrap");
+      const progressFill = playerEl.querySelector(".sp-progress-fill");
+      const currentEl = playerEl.querySelector(".sp-current");
+      const durationEl = playerEl.querySelector(".sp-duration");
+      const isHero = playerEl.dataset.isHero === "true";
+
+      if (!audio || !btn) return;
+
+      const setPlayingState = (playing) => {
+        playerEl.classList.toggle("is-playing", playing);
+        if (isHero) syncHeroVisuals(playing);
+      };
+
+      btn.addEventListener("click", () => {
+        if (audio.paused) {
+          if (activeAudioPlayer && activeAudioPlayer !== audio) {
+            activeAudioPlayer.pause();
+          }
+          activeAudioPlayer = audio;
+          audio.play().catch(() => {});
+        } else {
+          audio.pause();
+        }
+      });
+
+      audio.addEventListener("play", () => {
+        if (activeAudioPlayer && activeAudioPlayer !== audio) {
+          activeAudioPlayer.pause();
+        }
+        activeAudioPlayer = audio;
+        setPlayingState(true);
+      });
+
+      audio.addEventListener("pause", () => {
+        setPlayingState(false);
+      });
+
+      audio.addEventListener("ended", () => {
+        setPlayingState(false);
+        if (progressFill) progressFill.style.width = "0%";
+        if (currentEl) currentEl.textContent = "0:00";
+      });
+
+      audio.addEventListener("loadedmetadata", () => {
+        if (durationEl && Number.isFinite(audio.duration)) {
+          durationEl.textContent = formatTime(audio.duration);
+        }
+      });
+
+      audio.addEventListener("timeupdate", () => {
+        if (!Number.isFinite(audio.duration) || audio.duration <= 0) return;
+        const pct = Math.min(100, (audio.currentTime / audio.duration) * 100);
+        if (progressFill) progressFill.style.width = `${pct}%`;
+        if (currentEl) currentEl.textContent = formatTime(audio.currentTime);
+        if (progressWrap) progressWrap.setAttribute("aria-valuenow", String(Math.round(pct)));
+      });
+
+      if (progressWrap) {
+        progressWrap.addEventListener("click", (e) => {
+          if (!Number.isFinite(audio.duration) || audio.duration <= 0) return;
+          const rect = progressWrap.getBoundingClientRect();
+          const ratio = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
+          audio.currentTime = ratio * audio.duration;
+        });
+      }
+    });
+  }
+
+  function applyHeroTrackText() {
+    const ht = DATA.heroTrack;
+    if (!ht) return;
+    const badge = document.getElementById("heroPlayerBadge");
+    const artist = document.getElementById("heroTrackArtist");
+    const title = document.getElementById("heroTrackTitle");
+    const desc = document.getElementById("heroTrackDesc");
+    if (badge) badge.textContent = currentLang === "en" ? ht.badgeEN : ht.badgeES;
+    if (artist) artist.textContent = ht.artist;
+    if (title) title.textContent = ht.title;
+    if (desc) desc.textContent = currentLang === "en" ? ht.descEN : ht.descES;
+  }
+
+  function updateFilterLabels() {
+    const counts = {
+      all: DATA.portfolio.length,
+      production: DATA.portfolio.filter((i) => i.category === "production").length,
+      mixing: DATA.portfolio.filter((i) => i.category === "mixing").length,
+      transcription: DATA.portfolio.filter((i) => i.category === "transcription").length
+    };
+    document.querySelectorAll("#portfolioFilters .filter-btn").forEach((btn) => {
+      const f = btn.dataset.filter;
+      const label = t(`filter.${f}`);
+      btn.textContent = `${label} (${counts[f] ?? 0})`;
+      btn.classList.toggle("is-active", f === currentFilter);
+    });
+  }
+
   function applyTranslations() {
     document.documentElement.lang = currentLang;
     document.querySelectorAll("[data-i18n]").forEach((el) => {
       const key = el.getAttribute("data-i18n");
       const val = t(key);
-      if (val.includes("<strong>")) {
+      if (val.includes("<strong>") || val.includes("<em>")) {
         el.innerHTML = val;
       } else {
         el.textContent = val;
       }
     });
 
-    // Actualiza placeholders del formulario
+    applyHeroTrackText();
+    updateFilterLabels();
+
     const nameInput = document.getElementById("artistName");
     const notesInput = document.getElementById("projectNotes");
     if (nameInput) {
@@ -232,8 +355,8 @@
     }
     if (notesInput) {
       notesInput.placeholder = currentLang === "en"
-        ? "I have a voice memo with guitar chords and want a groovy Pop/R&B production..."
-        : "Tengo una nota de voz con guitarra y busco un sonido Pop/R&B con bajo real...";
+        ? "I have a voice memo with guitar chords and want a groovy Pop/Funk production..."
+        : "Tengo una nota de voz con guitarra y busco un sonido Pop/Funk con bajo real...";
     }
 
     document.querySelectorAll(".lang-btn").forEach((btn) => {
@@ -256,23 +379,50 @@
       const extLabel = currentLang === "en" ? item.externalLabelEN : item.externalLabelES;
 
       let mediaHTML = "";
-      if (item.mediaType === "spotify") {
+      if (item.mediaType === "audio" && item.localAudio) {
+        const coverHTML = item.cover
+          ? `<div class="track-cover-wrap"><img src="${item.cover}" alt="${item.artist} - ${item.title}" class="track-cover" loading="lazy" /></div>`
+          : "";
         mediaHTML = `
-          <iframe
-            src="https://open.spotify.com/embed/track/${item.spotifyTrackId}?utm_source=generator&theme=0"
-            height="152"
-            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-            loading="lazy"
-            title="${item.artist} - ${item.title}">
-          </iframe>
+          ${coverHTML}
+          <div class="studio-player" data-audio-player data-src="${item.localAudio}">
+            <button type="button" class="sp-play-btn" aria-label="Reproducir ${item.title}">
+              <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14v14l11-7-11-7z"/></svg>
+              <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+            </button>
+            <div class="sp-track-col">
+              <div class="sp-progress-wrap" role="slider" tabindex="0" aria-label="Progreso del audio" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                <div class="sp-waveform" aria-hidden="true"></div>
+                <div class="sp-progress-fill"></div>
+              </div>
+              <div class="sp-times">
+                <span class="sp-current">0:00</span>
+                <span class="sp-duration">--:--</span>
+              </div>
+            </div>
+            <audio preload="metadata" src="${item.localAudio}"></audio>
+          </div>
         `;
       } else if (item.mediaType === "youtube") {
+        const thumbSrc = item.cover || `https://i.ytimg.com/vi/${item.youtubeId}/hqdefault.jpg`;
+        mediaHTML = `
+          <div class="yt-slot" data-yt-slot="${item.youtubeId}">
+            <button type="button" class="yt-facade" data-yt-play="${item.youtubeId}" data-yt-title="${item.artist} - ${item.title}" aria-label="Reproducir video ${item.title}">
+              <img src="${thumbSrc}" alt="${item.title}" loading="lazy" />
+              <span class="yt-facade-overlay">
+                <span class="yt-play-pill" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14v14l11-7-11-7z"/></svg>
+                </span>
+              </span>
+            </button>
+          </div>
+        `;
+      } else if (item.mediaType === "spotify") {
         mediaHTML = `
           <iframe
-            class="yt-embed"
-            src="https://www.youtube.com/embed/${item.youtubeId}"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen
+            class="spotify-frame"
+            src="https://open.spotify.com/embed/track/${item.spotifyTrackId}?utm_source=generator&theme=0"
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
             loading="lazy"
             title="${item.artist} - ${item.title}">
           </iframe>
@@ -281,54 +431,37 @@
         const coverHTML = item.cover
           ? `<div class="track-cover-wrap"><img src="${item.cover}" alt="${item.artist} - ${item.title}" class="track-cover" loading="lazy" /></div>`
           : "";
-        if (item.localAudio) {
-          mediaHTML = `
-            ${coverHTML}
-            <div class="inline-audio-box">
-              <audio class="native-audio" controls preload="none" src="${item.localAudio}"></audio>
-            </div>
-          `;
-        } else {
-          mediaHTML = `
-            ${coverHTML}
-            <div class="inline-audio-box" data-drive-container="${item.driveId}">
-              <button type="button" class="inline-play-btn" data-drive-play="${item.driveId}" data-track-title="${item.artist} - ${item.title}">
-                <span class="play-circle" aria-hidden="true">▶</span>
-                <span class="play-meta">
-                  <strong>${t("play.click")}</strong>
-                  <span>${t("play.sub")}</span>
-                </span>
-              </button>
-            </div>
-          `;
-        }
+        mediaHTML = `
+          ${coverHTML}
+          <div class="inline-audio-box" data-drive-container="${item.driveId}">
+            <button type="button" class="inline-play-btn" data-drive-play="${item.driveId}" data-track-title="${item.artist} - ${item.title}">
+              <span class="play-circle" aria-hidden="true">▶</span>
+              <span class="play-meta">
+                <strong>${t("play.click")}</strong>
+                <span>${t("play.sub")}</span>
+              </span>
+            </button>
+          </div>
+        `;
       } else {
-        mediaHTML = item.cover
-          ? `
-            <div class="track-cover-wrap track-cover-tall">
-              <img src="${item.cover}" alt="${item.artist} - ${item.title}" class="track-cover" loading="lazy" />
+        mediaHTML = `
+          ${item.cover ? `<div class="track-cover-wrap"><img src="${item.cover}" alt="${item.artist} - ${item.title}" class="track-cover" loading="lazy" /></div>` : ""}
+          <div class="transcription-banner">
+            <span class="transcription-icon" aria-hidden="true">🎼</span>
+            <div>
+              <strong>${t("play.transTitle")}</strong>
+              <span>${t("play.transSub")}</span>
             </div>
-            <div class="transcription-banner">
-              <span class="transcription-icon" aria-hidden="true">🎼</span>
-              <div>
-                <strong>${t("play.transTitle")}</strong>
-                <span>${t("play.transSub")}</span>
-              </div>
-            </div>
-          `
-          : `
-            <div class="transcription-banner">
-              <span class="transcription-icon" aria-hidden="true">🎼</span>
-              <div>
-                <strong>${t("play.transTitle")}</strong>
-                <span>${t("play.transSub")}</span>
-              </div>
-            </div>
-          `;
+          </div>
+        `;
       }
 
+      const linkHTML = item.externalUrl && extLabel
+        ? `<a href="${item.externalUrl}" target="_blank" rel="noopener noreferrer" class="track-link">${extLabel} ↗</a>`
+        : "";
+
       return `
-        <article class="track-card" id="track-${item.id}">
+        <article class="track-card spotlight-card ${item.featured ? "is-featured-card" : ""}" id="track-${item.id}">
           <div class="track-top">
             <span class="track-genre">${genre}</span>
             <span class="track-year">${item.year}</span>
@@ -340,16 +473,38 @@
           <div class="role-chips">
             ${roles.map((r) => `<span class="role-chip">${r}</span>`).join("")}
           </div>
-          <a href="${item.externalUrl}" target="_blank" rel="noopener noreferrer" class="track-link">
-            ${extLabel} ↗
-          </a>
+          ${linkHTML}
         </article>
       `;
     }).join("");
 
-    // Click para cargar el iframe de Google Drive inline bajo demanda (rápido y limpio)
+    // Vincula reproductores nativos estilizados
+    bindStudioPlayers(grid);
+
+    // Vincula YouTube Facade (carga iframe con autoplay al clic)
+    grid.querySelectorAll("[data-yt-play]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        if (activeAudioPlayer) activeAudioPlayer.pause();
+        const ytId = btn.getAttribute("data-yt-play");
+        const title = btn.getAttribute("data-yt-title");
+        const slot = btn.closest("[data-yt-slot]");
+        if (!slot) return;
+        slot.innerHTML = `
+          <iframe
+            class="yt-embed"
+            src="https://www.youtube.com/embed/${ytId}?autoplay=1&rel=0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+            title="${title}">
+          </iframe>
+        `;
+      });
+    });
+
+    // Vincula Drive fallback
     grid.querySelectorAll("[data-drive-play]").forEach((btn) => {
       btn.addEventListener("click", () => {
+        if (activeAudioPlayer) activeAudioPlayer.pause();
         const driveId = btn.getAttribute("data-drive-play");
         const title = btn.getAttribute("data-track-title");
         const box = btn.closest("[data-drive-container]");
@@ -364,6 +519,8 @@
         `;
       });
     });
+
+    bindSpotlights(grid);
   }
 
   function renderPackages() {
@@ -378,14 +535,14 @@
       const features = currentLang === "en" ? pkg.featuresEN : pkg.featuresES;
 
       return `
-        <article class="package-card ${pkg.featured ? "is-featured" : ""}">
+        <article class="package-card spotlight-card ${pkg.featured ? "is-featured" : ""}">
           <span class="pkg-badge">${badge}</span>
           <h3 class="pkg-name">${name}</h3>
           <p class="pkg-ideal">${ideal}</p>
           <div class="pkg-price-wrap">
             <span class="pkg-from">${t("packages.from")}</span>
             <div class="pkg-price">${formatPrice(pkg.priceCOP, pkg.priceUSD)}</div>
-            <span class="pkg-turnaround">⏱ ${turnaround}</span>
+            <span class="pkg-turnaround">${turnaround}</span>
           </div>
           <ul class="pkg-features">
             ${features.map((f) => `<li>${f}</li>`).join("")}
@@ -408,6 +565,8 @@
         document.getElementById("cotizar")?.scrollIntoView({ behavior: "smooth" });
       });
     });
+
+    bindSpotlights(grid);
   }
 
   function renderAddons() {
@@ -523,9 +682,7 @@
 
   function updateEstimate() {
     const el = document.getElementById("estimateValue");
-    if (el) {
-      el.textContent = computeEstimate();
-    }
+    if (el) el.textContent = computeEstimate();
   }
 
   function buildBriefText() {
@@ -600,6 +757,71 @@
     }
   }
 
+  // Efecto Spotlight sutil con el cursor
+  function bindSpotlights(root = document) {
+    if (window.matchMedia("(pointer: coarse)").matches) return;
+    root.querySelectorAll(".spotlight-card").forEach((card) => {
+      if (card.dataset.spotBound === "1") return;
+      card.dataset.spotBound = "1";
+      card.addEventListener("pointermove", (e) => {
+        const rect = card.getBoundingClientRect();
+        card.style.setProperty("--mx", `${e.clientX - rect.left}px`);
+        card.style.setProperty("--my", `${e.clientY - rect.top}px`);
+      });
+    });
+  }
+
+  // Animación de revelado suave al hacer scroll
+  function initScrollReveals() {
+    const els = document.querySelectorAll(".reveal");
+    if (!("IntersectionObserver" in window)) {
+      els.forEach((el) => el.classList.add("is-visible"));
+      return;
+    }
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            io.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12, rootMargin: "0px 0px -30px 0px" }
+    );
+    els.forEach((el) => io.observe(el));
+  }
+
+  // Barra de progreso de lectura + header condensado
+  function initScrollChrome() {
+    const header = document.querySelector(".site-header");
+    const progress = document.getElementById("scrollProgress");
+    const onScroll = () => {
+      const y = window.scrollY;
+      if (header) header.classList.toggle("is-scrolled", y > 24);
+      if (progress) {
+        const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = maxScroll > 0 ? Math.min(100, (y / maxScroll) * 100) : 0;
+        progress.style.width = `${pct}%`;
+      }
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+  }
+
+  function renderAll() {
+    applyTranslations();
+    renderPortfolio();
+    renderPackages();
+    renderAddons();
+    renderSecondaryServices();
+    renderFAQ();
+    renderServiceSelect();
+    renderMartinCarousel();
+    updateEstimate();
+  }
+
+  // Controles Carrusel
   document.getElementById("carouselPrev")?.addEventListener("click", () => {
     const len = (DATA.martinGallery || []).length;
     if (!len) return;
@@ -614,19 +836,7 @@
     renderMartinCarousel();
   });
 
-  function renderAll() {
-    applyTranslations();
-    renderPortfolio();
-    renderPackages();
-    renderAddons();
-    renderSecondaryServices();
-    renderFAQ();
-    renderServiceSelect();
-    renderMartinCarousel();
-    updateEstimate();
-  }
-
-  // Event listeners
+  // Cambio de idioma y moneda
   document.querySelectorAll(".lang-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
       currentLang = btn.dataset.lang;
@@ -643,10 +853,11 @@
     });
   });
 
-  document.querySelectorAll(".filter-btn").forEach((btn) => {
+  // Filtros del portafolio
+  document.querySelectorAll("#portfolioFilters .filter-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
       currentFilter = btn.dataset.filter;
-      document.querySelectorAll(".filter-btn").forEach((b) => b.classList.toggle("is-active", b === btn));
+      updateFilterLabels();
       renderPortfolio();
     });
   });
@@ -694,5 +905,10 @@
   const yearEl = document.getElementById("currentYear");
   if (yearEl) yearEl.textContent = new Date().getFullYear();
 
+  // Inicialización
   renderAll();
+  bindStudioPlayers(document);
+  bindSpotlights(document);
+  initScrollReveals();
+  initScrollChrome();
 })();
