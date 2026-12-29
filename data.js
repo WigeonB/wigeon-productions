@@ -308,8 +308,8 @@ window.WIGEON_DATA = {
       badgeEN: "Custom Foundation",
       nameES: "Producción Instrumental",
       nameEN: "Custom Instrumental Production",
-      priceCOP: 650000,
-      priceUSD: 220,
+      priceCOP: 420000,
+      priceUSD: 130,
       turnaroundES: "7–10 días hábiles",
       turnaroundEN: "7–10 business days",
       idealES: "Ideal para cantantes que ya tienen melodía/letra y graban sus voces aparte.",
@@ -336,8 +336,8 @@ window.WIGEON_DATA = {
       badgeEN: "Most Popular",
       nameES: "Producción Completa",
       nameEN: "Full Release-Ready Production",
-      priceCOP: 1100000,
-      priceUSD: 380,
+      priceCOP: 750000,
+      priceUSD: 240,
       turnaroundES: "10–14 días hábiles",
       turnaroundEN: "10–14 business days",
       idealES: "De una nota de voz o maqueta acústica a canción terminada lista para Spotify.",
@@ -366,8 +366,8 @@ window.WIGEON_DATA = {
       badgeEN: "Post-Production",
       nameES: "Mezcla & Mastering",
       nameEN: "Mixing & Mastering",
-      priceCOP: 300000,
-      priceUSD: 100,
+      priceCOP: 180000,
+      priceUSD: 65,
       turnaroundES: "4–6 días hábiles",
       turnaroundEN: "4–6 business days",
       idealES: "Para artistas y bandas que ya tienen sus pistas grabadas y buscan sonido comercial.",
@@ -399,8 +399,8 @@ window.WIGEON_DATA = {
       nameEN: "Live acoustic drums (session drummer)",
       descES: "Si tu canción de Funk, Jazz o Pop pide batería acústica real, coordino grabación multipista con baterista profesional.",
       descEN: "When your Funk, Jazz, or Pop track calls for live acoustic drums, I coordinate multitrack recording with a pro session drummer.",
-      priceCOP: 300000,
-      priceUSD: 110
+      priceCOP: 280000,
+      priceUSD: 95
     },
     {
       id: "dnda-transcription",
@@ -408,8 +408,8 @@ window.WIGEON_DATA = {
       nameEN: "Professional Sheet Music PDF (Copyright / Lead Sheet)",
       descES: "Transcripción limpia en software de notación lista para registrar tu obra musical sin complicaciones.",
       descEN: "Clean notation-software PDF lead sheet ready for copyright registration or live musicians.",
-      priceCOP: 100000,
-      priceUSD: 35
+      priceCOP: 70000,
+      priceUSD: 25
     },
     {
       id: "studio-vocals",
@@ -417,8 +417,8 @@ window.WIGEON_DATA = {
       nameEN: "In-person vocal session (Zipaquirá / Bogotá area)",
       descES: "Grabación guiada de voces, guitarras o bajo en mi home studio en Zipaquirá (Sabana de Bogotá).",
       descEN: "Guided vocal, guitar, or bass tracking session at my home studio in Zipaquirá (near Bogotá).",
-      priceCOP: 150000,
-      priceUSD: 50
+      priceCOP: 100000,
+      priceUSD: 35
     }
   ],
 
@@ -428,15 +428,24 @@ window.WIGEON_DATA = {
   secondaryServices: [
     {
       num: "I",
+      titleES: "Grabación de Sesión por Pista",
+      titleEN: "Session Instrument Tracking",
+      descES: "Grabación profesional a distancia de bajo eléctrico, teclados/piano o percusión latina en vivo (bongó, maracas de salsa, campana de mano y shaker) entregados en WAV 24-bit listos para tu mezcla.",
+      descEN: "Remote studio tracking for live electric bass, keyboards/piano, or live Latin percussion (bongos, salsa maracas, handbell, and shaker) delivered as clean 24-bit WAV stems.",
+      startingCOP: "Desde $80.000 COP / pista",
+      startingEN: "From $30 USD / track"
+    },
+    {
+      num: "II",
       titleES: "Transcripción Musical & Partituras",
       titleEN: "Music Transcription & Sheet Music",
       descES: "Transcripción fiel de canciones o álbumes completos a PDF profesional (melodía, armonía, letra o arreglos) para registro de derechos de autor (DNDA) o montaje en vivo.",
       descEN: "Accurate transcription of singles or full albums into clean PDF sheet music (melody, chords, lyrics, or parts) for copyright registration or live bands.",
-      startingCOP: "Desde $100.000 COP / canción",
-      startingEN: "From $35 USD / song"
+      startingCOP: "Desde $70.000 COP / canción",
+      startingEN: "From $25 USD / song"
     },
     {
-      num: "II",
+      num: "III",
       titleES: "Diseño Sonoro",
       titleEN: "Sound Design",
       descES: "Creación, edición y procesamiento de texturas, identidades sonoras y audio para piezas audiovisuales, podcasts, comerciales y proyectos creativos.",
@@ -445,13 +454,13 @@ window.WIGEON_DATA = {
       startingEN: "Custom project quote"
     },
     {
-      num: "III",
+      num: "IV",
       titleES: "Diagnóstico & Calibración de Sistemas",
       titleEN: "Audio System Measurement & Calibration",
       descES: "Medición acústica, análisis y ajuste técnico de sistemas de sonido para home studios, bares con música en vivo, iglesias y salas (presencial en Sabana de Bogotá y Bogotá).",
       descEN: "Acoustic measurement, diagnostics, and system tuning for home studios, live music venues, churches, and spaces (on-site in Bogotá / Sabana area).",
-      startingCOP: "Desde $400.000 COP",
-      startingEN: "On-site (Colombia) / Remote Studio Consult $80 USD"
+      startingCOP: "Desde $280.000 COP",
+      startingEN: "On-site (Colombia) / Remote Studio Consult $60 USD"
     }
   ],
 

@@ -634,16 +634,22 @@
         label: `${currentLang === "en" ? p.nameEN : p.nameES} (${formatPrice(p.priceCOP, p.priceUSD)})`
       })),
       {
+        id: "session-tracking",
+        label: currentLang === "en"
+          ? "Session Instrument Tracking — Bass / Keys / Latin Perc (From $30 USD)"
+          : "Grabación de Sesión — Bajo / Teclados / Percusión Latina (Desde $80.000 COP)"
+      },
+      {
         id: "transcription",
         label: currentLang === "en"
-          ? "Music Transcription / Sheet Music PDF (From $35 USD)"
-          : "Transcripción Musical / Partitura DNDA (Desde $100.000 COP)"
+          ? "Music Transcription / Sheet Music PDF (From $25 USD)"
+          : "Transcripción Musical / Partitura DNDA (Desde $70.000 COP)"
       },
       {
         id: "calibration",
         label: currentLang === "en"
-          ? "Audio System Calibration / Studio Consult"
-          : "Diagnóstico y Calibración de Sistema de Audio"
+          ? "Audio System Calibration / Studio Consult (From $60 USD)"
+          : "Diagnóstico y Calibración de Sistema de Audio (Desde $280.000 COP)"
       }
     ];
 
@@ -661,12 +667,15 @@
     if (pkg) {
       baseCOP = pkg.priceCOP;
       baseUSD = pkg.priceUSD;
+    } else if (selectedId === "session-tracking") {
+      baseCOP = 80000;
+      baseUSD = 30;
     } else if (selectedId === "transcription") {
-      baseCOP = 100000;
-      baseUSD = 35;
+      baseCOP = 70000;
+      baseUSD = 25;
     } else if (selectedId === "calibration") {
-      baseCOP = 400000;
-      baseUSD = 80;
+      baseCOP = 280000;
+      baseUSD = 60;
     }
 
     document.querySelectorAll('#quoteAddonsList input[type="checkbox"]:checked').forEach((cb) => {
