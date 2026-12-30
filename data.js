@@ -67,6 +67,26 @@ window.WIGEON_DATA = {
       descriptionEN: "Studio recording for Duo Milandí, live electric bass performance, and final mixing preserving natural jazz dynamics and warmth."
     },
     {
+      id: "wigeon-gtavi-beat",
+      featured: true,
+      category: "production",
+      genreTag: "Future 80's / Funk · YouTube",
+      genreTagEN: "Future 80's / Funk · YouTube",
+      title: "Beat para la Radio de GTA VI",
+      artist: "WIGEON Productions · Instrumental Original",
+      year: "YouTube Production",
+      mediaType: "youtube",
+      youtubeId: "7dmHvioFHzs",
+      cover: "assets/youtube-thumbs/GTAVI_FINAL_SonidoGTAVI_Clean.jpg",
+      externalUrl: "https://www.youtube.com/watch?v=7dmHvioFHzs",
+      externalLabelES: "Ver producción en YouTube",
+      externalLabelEN: "Watch production on YouTube",
+      rolesES: ["Composición Original", "Bajo Slap en Vivo", "Guitarras Funk", "Mezcla"],
+      rolesEN: ["Original Composition", "Live Slap Bass", "Funk Guitars", "Mixing"],
+      descriptionES: "Beat original inspirado en la estética Future 80's / Dance de GTA VI (sin IA): sintes ochenteros, batería Beatmaker VICE, bajo eléctrico real con slap, dos guitarras funk y shaker en vivo.",
+      descriptionEN: "100% original instrumental inspired by GTA VI's Future 80's / Dance aesthetic (no AI): retro synths, Beatmaker VICE drums, live funk slap bass, dual electric guitars, and live shaker."
+    },
+    {
       id: "wigeon-disco-house-breakdown",
       featured: true,
       category: "production",
